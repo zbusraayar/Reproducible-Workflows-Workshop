@@ -7,3 +7,10 @@ git add <filename>
 git commit
 
 commands to save and exit nano: ctrl+ o , enter, ctrl+x
+
+ git blame notes.txt
+
+git branch --> tells you what branch you are in and other branch options. 
+git branch <branch_name> --> make new branch
+git checkout <branch_name> --> switch to the new branch
+
