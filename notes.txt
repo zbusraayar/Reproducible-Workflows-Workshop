@@ -1,0 +1,9 @@
+git workflow commands:
+
+git status
+
+git add <filename>
+
+git commit
+
+commands to save and exit nano: ctrl+ o , enter, ctrl+x
